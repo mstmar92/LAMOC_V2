@@ -113,13 +113,6 @@ The names in the code and in the manuscript differ as follows.
 
 All parameters are set in `LAMOC_DefaultParams.m`.
 
-## Evaluation protocols
-
-`LAMOC_Evaluate.m` implements the two protocols of the manuscript:
-
-* `fair`: the reported solution is selected from the Pareto front without reference complexes (minimum distance to the ideal point); overlap score OS >= 0.2; predicted complexes with fewer than three proteins removed; exact maximum matching ratio.
-* `legacy_bestF1`: the procedure of the published evolutionary methods (predicted complexes restricted to reference proteins, Jaccard >= 0.2, best F-score of the archive). `legacy_idealsel` applies the same matching to the reference-free selection.
-
 ## Repository content
 
 | Path | Content |
