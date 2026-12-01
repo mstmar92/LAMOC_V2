@@ -7,8 +7,6 @@ Otto-von-Guericke-University Magdeburg
 
 This repository contains the MATLAB implementation of LAMOC, the scripts that build the GO similarity layers, run all experiments and compute every result reported in the manuscript, and the summary results of all runs.
 
-> **Version note.** This is version 2.0, which accompanies the revised manuscript. The code of the originally submitted version is kept in the release `v1.0-initial-submission`. In version 2.0, the decoded complexes are refined by the core-boundary repair without rewriting the edge-based chromosome (Baldwinian refinement), the mutation operator of the earlier version is no longer part of the framework, and all GO layers are rebuilt with one annotation pipeline.
-
 ## Overview
 
 LAMOC represents a protein network as two layers over the same proteins:
