@@ -1,0 +1,295 @@
+Case-study candidates: Collins, LAMOC, run 2 (F = 0.7548, median over runs = 0.7566)
+Predicted complexes: 216 | matched (OS>=0.20): 149 | exact (OS=1): 33
+Annotated background proteins: 1596
+
+#################### PARTIALLY MATCHED (0.2 <= OS < 0.7) ####################
+
+------------------------------------------------------------
+Complex #92 | size 6 | density 0.733 | mean GO sim 0.661
+Members : YBR105C YDL082W YGL227W YIL017C YIL097W YMR135C
+Best reference #44 (size 6), OS = 0.694
+  shared  (5): YBR105C YGL227W YIL017C YIL097W YMR135C
+  extra   (1): YDL082W
+  missing (1): YDR255C
+  annotated members: 6 of 6
+  BP GO:0045721 negative regulation of gluconeogenesis                   5/ 6 members,    6 in network, p = 4.20e-13
+  BP GO:0006111 regulation of gluconeogenesis                            5/ 6 members,    9 in network, p = 8.80e-12
+  BP GO:0045912 negative regulation of carbohydrate metabolic process    5/ 6 members,    9 in network, p = 8.80e-12
+  BP GO:0010906 regulation of glucose metabolic process                  5/ 6 members,   10 in network, p = 1.76e-11
+  BP GO:0062014 negative regulation of small molecule metabolic process  5/ 6 members,   10 in network, p = 1.76e-11
+  MF GO:0030674 protein-macromolecule adaptor activity                   2/ 6 members,  100 in network, p = 4.94e-02
+  MF GO:0060090 molecular adaptor activity                               2/ 6 members,  133 in network, p = 8.28e-02
+  MF GO:0005488 binding                                                  6/ 6 members, 1538 in network, p = 8.01e-01
+  MF GO:0005515 protein binding                                          5/ 6 members, 1467 in network, p = 9.22e-01
+  MF GO:0003674 molecular_function                                       6/ 6 members, 1596 in network, p = 1.00e+00
+  CC GO:0034657 GID complex                                              5/ 6 members,    6 in network, p = 4.20e-13
+  CC GO:0000151 ubiquitin ligase complex                                 5/ 6 members,   32 in network, p = 1.39e-08
+  CC GO:1990234 transferase complex                                      5/ 6 members,  254 in network, p = 5.15e-04
+  CC GO:0140535 intracellular protein-containing complex                 5/ 6 members,  286 in network, p = 9.19e-04
+  CC GO:1902494 catalytic complex                                        5/ 6 members,  492 in network, p = 1.23e-02
+
+------------------------------------------------------------
+Complex #85 | size 25 | density 0.673 | mean GO sim 0.694
+Members : YBR081C YBR198C YCL010C YDR145W YDR167W YDR176W YDR392W YDR448W YER148W YGL066W YGL112C YGR252W YGR274C YHR099W YLR055C YML015C YML098W YMR005W YMR223W YMR227C YMR236W YOL148C YPL011C YPL254W YPL047W
+Best reference #9 (size 19), OS = 0.682
+  shared  (18): YBR081C YBR198C YCL010C YDR145W YDR167W YDR176W YDR392W YDR448W YGL066W YGL112C YGR252W YHR099W YLR055C YMR223W YMR236W YOL148C YPL254W YPL047W
+  extra   (7): YER148W YGR274C YML015C YML098W YMR005W YMR227C YPL011C
+  missing (1): YER164W
+  annotated members: 25 of 25
+  BP GO:0006357 regulation of transcription by RNA polymerase II        25/25 members,  232 in network, p = 3.64e-22
+  BP GO:0006355 regulation of DNA-templated transcription               25/25 members,  303 in network, p = 3.98e-19
+  BP GO:2001141 regulation of RNA biosynthetic process                  25/25 members,  303 in network, p = 3.98e-19
+  BP GO:0051252 regulation of RNA metabolic process                     25/25 members,  339 in network, p = 7.37e-18
+  BP GO:0019219 regulation of nucleobase-containing compound metabolic process 25/25 members,  370 in network, p = 7.10e-17
+  MF GO:0016251 RNA polymerase II general transcription initiation factor activity 10/25 members,   18 in network, p = 4.65e-15
+  MF GO:0140223 general transcription initiation factor activity        10/25 members,   22 in network, p = 6.63e-14
+  MF GO:0046982 protein heterodimerization activity                     10/25 members,   31 in network, p = 4.21e-12
+  MF GO:0046983 protein dimerization activity                           10/25 members,   42 in network, p = 1.27e-10
+  MF GO:0003712 transcription coregulator activity                      10/25 members,   60 in network, p = 5.54e-09
+  CC GO:0000124 SAGA complex                                            18/25 members,   19 in network, p = 1.42e-35
+  CC GO:0070461 SAGA-type complex                                       18/25 members,   19 in network, p = 1.42e-35
+  CC GO:0046695 SLIK (SAGA-like) complex                                15/25 members,   16 in network, p = 6.54e-29
+  CC GO:0000123 histone acetyltransferase complex                       18/25 members,   44 in network, p = 6.92e-25
+  CC GO:0031248 protein acetyltransferase complex                       18/25 members,   51 in network, p = 1.82e-23
+
+------------------------------------------------------------
+Complex #104 | size 10 | density 0.933 | mean GO sim 0.856
+Members : YBR198C YDR145W YDR167W YGR274C YML015C YML098W YMR005W YMR227C YMR236W YPL011C
+Best reference #16 (size 15), OS = 0.667
+  shared  (10): YBR198C YDR145W YDR167W YGR274C YML015C YML098W YMR005W YMR227C YMR236W YPL011C
+  extra   (0): 
+  missing (5): YCR042C YER148W YGL112C YML114C YPL129W
+  annotated members: 10 of 10
+  BP GO:0006367 transcription initiation at RNA polymerase II promoter   9/10 members,   69 in network, p = 3.02e-12
+  BP GO:0006366 transcription by RNA polymerase II                      10/10 members,  150 in network, p = 4.07e-11
+  BP GO:0045944 positive regulation of transcription by RNA polymerase II 10/10 members,  156 in network, p = 6.10e-11
+  BP GO:0006352 DNA-templated transcription initiation                   9/10 members,   95 in network, p = 6.17e-11
+  BP GO:0051123 RNA polymerase II preinitiation complex assembly         7/10 members,   38 in network, p = 2.78e-10
+  MF GO:0016251 RNA polymerase II general transcription initiation factor activity  8/10 members,   18 in network, p = 1.90e-15
+  MF GO:0140223 general transcription initiation factor activity         8/10 members,   22 in network, p = 1.38e-14
+  MF GO:0046982 protein heterodimerization activity                      7/10 members,   31 in network, p = 5.87e-11
+  MF GO:0046983 protein dimerization activity                            7/10 members,   42 in network, p = 5.91e-10
+  MF GO:0003682 chromatin binding                                        8/10 members,   93 in network, p = 4.05e-09
+  CC GO:0005669 transcription factor TFIID complex                      10/10 members,   15 in network, p = 1.05e-22
+  CC GO:0016591 RNA polymerase II, holoenzyme                           10/10 members,   49 in network, p = 2.86e-16
+  CC GO:0055029 nuclear DNA-directed RNA polymerase complex             10/10 members,   53 in network, p = 6.79e-16
+  CC GO:0090575 RNA polymerase II transcription regulator complex       10/10 members,   58 in network, p = 1.82e-15
+  CC GO:0005667 transcription regulator complex                         10/10 members,   65 in network, p = 6.23e-15
+
+------------------------------------------------------------
+Complex #169 | size 9 | density 0.694 | mean GO sim 0.798
+Members : YDR498C YGL098W YGL145W YKL196C YLR268W YLR440C YNL258C YOR075W YMR197C
+Best reference #71 (size 6), OS = 0.667
+  shared  (6): YDR498C YGL098W YGL145W YLR440C YNL258C YOR075W
+  extra   (3): YKL196C YLR268W YMR197C
+  missing (0): 
+  annotated members: 9 of 9
+  BP GO:0006890 retrograde vesicle-mediated transport, Golgi to endoplasmic reticulum  7/ 9 members,   21 in network, p = 7.98e-13
+  BP GO:0006906 vesicle fusion                                           6/ 9 members,   11 in network, p = 1.69e-12
+  BP GO:0090174 organelle membrane fusion                                6/ 9 members,   12 in network, p = 3.38e-12
+  BP GO:0061025 membrane fusion                                          6/ 9 members,   13 in network, p = 6.27e-12
+  BP GO:0048193 Golgi vesicle transport                                  9/ 9 members,  101 in network, p = 1.15e-11
+  MF GO:0005484 SNAP receptor activity                                   6/ 9 members,    7 in network, p = 2.58e-14
+  MF GO:0140522 fusogenic activity                                       6/ 9 members,    7 in network, p = 2.58e-14
+  MF GO:0030674 protein-macromolecule adaptor activity                   6/ 9 members,  100 in network, p = 3.77e-06
+  MF GO:0060090 molecular adaptor activity                               6/ 9 members,  133 in network, p = 2.05e-05
+  MF GO:0005515 protein binding                                          9/ 9 members, 1467 in network, p = 4.67e-01
+  CC GO:0031201 SNARE complex                                            6/ 9 members,    7 in network, p = 2.58e-14
+  CC GO:0005789 endoplasmic reticulum membrane                           9/ 9 members,   62 in network, p = 1.12e-13
+  CC GO:0098827 endoplasmic reticulum subcompartment                     9/ 9 members,   62 in network, p = 1.12e-13
+  CC GO:0042175 nuclear outer membrane-endoplasmic reticulum membrane network  9/ 9 members,   66 in network, p = 2.04e-13
+  CC GO:0031984 organelle subcompartment                                 9/ 9 members,   85 in network, p = 2.27e-12
+
+------------------------------------------------------------
+Complex #170 | size 9 | density 0.694 | mean GO sim 0.790
+Members : YDR498C YGL098W YGL145W YKL196C YLR268W YLR440C YNL258C YOR075W YOR036W
+Best reference #71 (size 6), OS = 0.667
+  shared  (6): YDR498C YGL098W YGL145W YLR440C YNL258C YOR075W
+  extra   (3): YKL196C YLR268W YOR036W
+  missing (0): 
+  annotated members: 9 of 9
+  BP GO:0006890 retrograde vesicle-mediated transport, Golgi to endoplasmic reticulum  7/ 9 members,   21 in network, p = 7.98e-13
+  BP GO:0006906 vesicle fusion                                           6/ 9 members,   11 in network, p = 1.69e-12
+  BP GO:0090174 organelle membrane fusion                                6/ 9 members,   12 in network, p = 3.38e-12
+  BP GO:0061025 membrane fusion                                          6/ 9 members,   13 in network, p = 6.27e-12
+  BP GO:0048193 Golgi vesicle transport                                  9/ 9 members,  101 in network, p = 1.15e-11
+  MF GO:0005484 SNAP receptor activity                                   6/ 9 members,    7 in network, p = 2.58e-14
+  MF GO:0140522 fusogenic activity                                       6/ 9 members,    7 in network, p = 2.58e-14
+  MF GO:0030674 protein-macromolecule adaptor activity                   6/ 9 members,  100 in network, p = 3.77e-06
+  MF GO:0060090 molecular adaptor activity                               6/ 9 members,  133 in network, p = 2.05e-05
+  MF GO:0005515 protein binding                                          9/ 9 members, 1467 in network, p = 4.67e-01
+  CC GO:0031201 SNARE complex                                            6/ 9 members,    7 in network, p = 2.58e-14
+  CC GO:0005789 endoplasmic reticulum membrane                           8/ 9 members,   62 in network, p = 2.88e-11
+  CC GO:0098827 endoplasmic reticulum subcompartment                     8/ 9 members,   62 in network, p = 2.88e-11
+  CC GO:0042175 nuclear outer membrane-endoplasmic reticulum membrane network  8/ 9 members,   66 in network, p = 4.88e-11
+  CC GO:0031984 organelle subcompartment                                 8/ 9 members,   85 in network, p = 4.04e-10
+
+------------------------------------------------------------
+Complex #194 | size 8 | density 0.893 | mean GO sim 0.801
+Members : YBR289W YDR073W YFL049W YHL025W YJL176C YNR023W YOR290C YPL016W
+Best reference #27 (size 12), OS = 0.667
+  shared  (8): YBR289W YDR073W YFL049W YHL025W YJL176C YNR023W YOR290C YPL016W
+  extra   (0): 
+  missing (4): YGR275W YMR033W YPL129W YPR034W
+  annotated members: 8 of 8
+  BP GO:0006338 chromatin remodeling                                     8/ 8 members,  177 in network, p = 1.98e-08
+  BP GO:0031496 positive regulation of mating type switching             3/ 8 members,    3 in network, p = 8.28e-08
+  BP GO:0006325 chromatin organization                                   8/ 8 members,  212 in network, p = 8.63e-08
+  BP GO:0006357 regulation of transcription by RNA polymerase II         8/ 8 members,  232 in network, p = 1.80e-07
+  BP GO:0045944 positive regulation of transcription by RNA polymerase II  7/ 8 members,  156 in network, p = 5.53e-07
+  MF GO:0061629 RNA polymerase II-specific DNA-binding transcription factor binding  3/ 8 members,   19 in network, p = 7.73e-05
+  MF GO:0140297 DNA-binding transcription factor binding                 3/ 8 members,   21 in network, p = 1.06e-04
+  MF GO:0008134 transcription factor binding                             3/ 8 members,   36 in network, p = 5.47e-04
+  MF GO:0031490 chromatin DNA binding                                    2/ 8 members,   12 in network, p = 1.42e-03
+  MF GO:0000182 rDNA binding                                             2/ 8 members,   13 in network, p = 1.67e-03
+  CC GO:0016514 SWI/SNF complex                                          8/ 8 members,   14 in network, p = 2.93e-18
+  CC GO:0070603 SWI/SNF superfamily-type complex                         8/ 8 members,   53 in network, p = 8.64e-13
+  CC GO:1904949 ATPase complex                                           8/ 8 members,   63 in network, p = 3.78e-12
+  CC GO:0000785 chromatin                                                8/ 8 members,  173 in network, p = 1.65e-08
+  CC GO:0005694 chromosome                                               8/ 8 members,  299 in network, p = 1.41e-06
+
+#################### UNMATCHED (OS < 0.2), ranked by density x GO ####################
+
+------------------------------------------------------------
+Complex #122 | size 5 | density 1.000 | mean GO sim 0.912
+Members : YCR002C YDL225W YHR107C YJR076C YLR314C
+Best reference #1 (size 57), OS = 0.000
+  shared  (0): 
+  extra   (5): YCR002C YDL225W YHR107C YJR076C YLR314C
+  missing (57): YBL027W YBL087C YBL092W YBR031W YBR191W YDL075W YDL081C YDL082W YDL136W YDR012W YDR382W YDR418W YDR471W YEL054C YGL030W YGL031C YGL076C YGL103W YGL135W YGL147C YGR034W YGR085C YHL001W YHL033C YHR010W YHR141C YIL018W YIL133C YJL177W YKL180W YLL045C YLR029C YLR075W YLR325C YLR340W YLR344W YLR406C YLR448W YML073C YMR142C YMR194W YMR242C YNL069C YNL301C YOL039W YOL120C YOL127W YOR063W YOR312C YPL131W YPL143W YPL198W YPL220W YER117W YOR234C YNL067W YPR102C
+  annotated members: 5 of 5
+  BP GO:0007105 cytokinesis, division site positioning                   5/ 5 members,    7 in network, p = 2.45e-13
+  BP GO:0032186 cellular bud neck septin ring organization               5/ 5 members,    7 in network, p = 2.45e-13
+  BP GO:0000921 septin ring assembly                                     5/ 5 members,   10 in network, p = 2.94e-12
+  BP GO:0000920 septum digestion after cytokinesis                       5/ 5 members,   14 in network, p = 2.33e-11
+  BP GO:0031106 septin ring organization                                 5/ 5 members,   14 in network, p = 2.33e-11
+  MF GO:0005200 structural constituent of cytoskeleton                   5/ 5 members,   11 in network, p = 5.39e-12
+  MF GO:0010314 phosphatidylinositol-5-phosphate binding                 4/ 5 members,    6 in network, p = 2.78e-10
+  MF GO:0070273 phosphatidylinositol-4-phosphate binding                 4/ 5 members,    8 in network, p = 1.30e-09
+  MF GO:0003924 GTPase activity                                          5/ 5 members,   30 in network, p = 1.66e-09
+  MF GO:0005525 GTP binding                                              5/ 5 members,   40 in network, p = 7.67e-09
+  CC GO:0005619 ascospore wall                                           5/ 5 members,    5 in network, p = 1.17e-14
+  CC GO:0031105 septin complex                                           5/ 5 members,    5 in network, p = 1.17e-14
+  CC GO:0031160 spore wall                                               5/ 5 members,    5 in network, p = 1.17e-14
+  CC GO:0000144 cellular bud neck septin ring                            5/ 5 members,    8 in network, p = 6.53e-13
+  CC GO:0005940 septin ring                                              5/ 5 members,   11 in network, p = 5.39e-12
+
+------------------------------------------------------------
+Complex #70 | size 14 | density 0.967 | mean GO sim 0.875
+Members : YBL027W YBL092W YBR031W YDL136W YDR382W YER074W YGL103W YGR034W YHL033C YHR141C YLR448W YMR194W YNL096C YOR063W
+Best reference #1 (size 57), OS = 0.180
+  shared  (12): YBL027W YBL092W YBR031W YDL136W YDR382W YGL103W YGR034W YHL033C YHR141C YLR448W YMR194W YOR063W
+  extra   (2): YER074W YNL096C
+  missing (45): YBL087C YBR191W YDL075W YDL081C YDL082W YDR012W YDR418W YDR471W YEL054C YGL030W YGL031C YGL076C YGL135W YGL147C YGR085C YHL001W YHR010W YIL018W YIL133C YJL177W YKL180W YLL045C YLR029C YLR075W YLR325C YLR340W YLR344W YLR406C YML073C YMR142C YMR242C YNL069C YNL301C YOL039W YOL120C YOL127W YOR312C YPL131W YPL143W YPL198W YPL220W YER117W YOR234C YNL067W YPR102C
+  annotated members: 14 of 14
+  BP GO:0002181 cytoplasmic translation                                 14/14 members,  124 in network, p = 1.44e-16
+  BP GO:0006412 translation                                             14/14 members,  226 in network, p = 9.15e-13
+  BP GO:0160307 protein biosynthetic process                            14/14 members,  226 in network, p = 9.15e-13
+  BP GO:0019538 protein metabolic process                               14/14 members,  445 in network, p = 1.48e-08
+  BP GO:0010467 gene expression                                         14/14 members,  762 in network, p = 3.00e-05
+  MF GO:0003735 structural constituent of ribosome                      14/14 members,  156 in network, p = 4.22e-15
+  MF GO:0005198 structural molecule activity                            14/14 members,  220 in network, p = 6.21e-13
+  MF GO:0003723 RNA binding                                              9/14 members,  378 in network, p = 1.36e-03
+  MF GO:0003676 nucleic acid binding                                     9/14 members,  576 in network, p = 2.93e-02
+  MF GO:0005488 binding                                                 11/14 members, 1538 in network, p = 9.99e-01
+  CC GO:0022626 cytosolic ribosome                                      14/14 members,  108 in network, p = 1.85e-17
+  CC GO:0022625 cytosolic large ribosomal subunit                       12/14 members,   59 in network, p = 1.76e-16
+  CC GO:0044391 ribosomal subunit                                       14/14 members,  160 in network, p = 6.11e-15
+  CC GO:0015934 large ribosomal subunit                                 12/14 members,   88 in network, p = 3.12e-14
+  CC GO:0005840 ribosome                                                14/14 members,  186 in network, p = 5.47e-14
+
+------------------------------------------------------------
+Complex #159 | size 7 | density 1.000 | mean GO sim 0.832
+Members : YDR060W YGR103W YHR088W YMR049C YMR290C YNL002C YPL043W
+Best reference #1 (size 57), OS = 0.000
+  shared  (0): 
+  extra   (7): YDR060W YGR103W YHR088W YMR049C YMR290C YNL002C YPL043W
+  missing (57): YBL027W YBL087C YBL092W YBR031W YBR191W YDL075W YDL081C YDL082W YDL136W YDR012W YDR382W YDR418W YDR471W YEL054C YGL030W YGL031C YGL076C YGL103W YGL135W YGL147C YGR034W YGR085C YHL001W YHL033C YHR010W YHR141C YIL018W YIL133C YJL177W YKL180W YLL045C YLR029C YLR075W YLR325C YLR340W YLR344W YLR406C YLR448W YML073C YMR142C YMR194W YMR242C YNL069C YNL301C YOL039W YOL120C YOL127W YOR063W YOR312C YPL131W YPL143W YPL198W YPL220W YER117W YOR234C YNL067W YPR102C
+  annotated members: 7 of 7
+  BP GO:0000463 maturation of LSU-rRNA from tricistronic rRNA transcript (SSU-rRNA, 5.8S rRNA, LSU-rRNA)  6/ 7 members,   37 in network, p = 7.04e-10
+  BP GO:0042273 ribosomal large subunit biogenesis                       7/ 7 members,   88 in network, p = 1.23e-09
+  BP GO:0000470 maturation of LSU-rRNA                                   6/ 7 members,   47 in network, p = 3.23e-09
+  BP GO:0042254 ribosome biogenesis                                      7/ 7 members,  274 in network, p = 4.12e-06
+  BP GO:0022613 ribonucleoprotein complex biogenesis                     7/ 7 members,  341 in network, p = 1.94e-05
+  MF GO:0019843 rRNA binding                                             5/ 7 members,   69 in network, p = 2.57e-06
+  MF GO:0070180 large ribosomal subunit rRNA binding                     3/ 7 members,   13 in network, p = 1.45e-05
+  MF GO:0003723 RNA binding                                              7/ 7 members,  378 in network, p = 4.01e-05
+  MF GO:0003676 nucleic acid binding                                     7/ 7 members,  576 in network, p = 7.79e-04
+  MF GO:0042134 rRNA primary transcript binding                          2/ 7 members,   12 in network, p = 1.07e-03
+  CC GO:0030687 preribosome, large subunit precursor                     6/ 7 members,   42 in network, p = 1.58e-09
+  CC GO:0005730 nucleolus                                                7/ 7 members,  198 in network, p = 4.12e-07
+  CC GO:0030684 preribosome                                              6/ 7 members,  130 in network, p = 1.71e-06
+  CC GO:0070545 PeBoW complex                                            2/ 7 members,    3 in network, p = 4.94e-05
+  CC GO:0031981 nuclear lumen                                            7/ 7 members,  397 in network, p = 5.66e-05
+
+------------------------------------------------------------
+Complex #177 | size 4 | density 0.833 | mean GO sim 0.808
+Members : YER071C YIL034C YIR003W YKL007W
+Best reference #1 (size 57), OS = 0.000
+  shared  (0): 
+  extra   (4): YER071C YIL034C YIR003W YKL007W
+  missing (57): YBL027W YBL087C YBL092W YBR031W YBR191W YDL075W YDL081C YDL082W YDL136W YDR012W YDR382W YDR418W YDR471W YEL054C YGL030W YGL031C YGL076C YGL103W YGL135W YGL147C YGR034W YGR085C YHL001W YHL033C YHR010W YHR141C YIL018W YIL133C YJL177W YKL180W YLL045C YLR029C YLR075W YLR325C YLR340W YLR344W YLR406C YLR448W YML073C YMR142C YMR194W YMR242C YNL069C YNL301C YOL039W YOL120C YOL127W YOR063W YOR312C YPL131W YPL143W YPL198W YPL220W YER117W YOR234C YNL067W YPR102C
+  annotated members: 4 of 4
+  BP GO:0030834 regulation of actin filament depolymerization            4/ 4 members,    6 in network, p = 5.57e-11
+  BP GO:1901879 regulation of protein depolymerization                   4/ 4 members,    6 in network, p = 5.57e-11
+  BP GO:0030837 negative regulation of actin filament polymerization     4/ 4 members,    7 in network, p = 1.30e-10
+  BP GO:0032272 negative regulation of protein polymerization            4/ 4 members,    7 in network, p = 1.30e-10
+  BP GO:0031333 negative regulation of protein-containing complex assembly  4/ 4 members,   10 in network, p = 7.80e-10
+  MF GO:0051015 actin filament binding                                   4/ 4 members,   23 in network, p = 3.29e-08
+  MF GO:0003779 actin binding                                            4/ 4 members,   33 in network, p = 1.52e-07
+  MF GO:0008092 cytoskeletal protein binding                             4/ 4 members,   58 in network, p = 1.58e-06
+  MF GO:0044877 protein-containing complex binding                       4/ 4 members,  110 in network, p = 2.14e-05
+  MF GO:0005515 protein binding                                          4/ 4 members, 1467 in network, p = 7.14e-01
+  CC GO:0030479 actin cortical patch                                     4/ 4 members,   34 in network, p = 1.72e-07
+  CC GO:0061645 endocytic patch                                          4/ 4 members,   35 in network, p = 1.94e-07
+  CC GO:0030864 cortical actin cytoskeleton                              4/ 4 members,   39 in network, p = 3.05e-07
+  CC GO:0030863 cortical cytoskeleton                                    4/ 4 members,   41 in network, p = 3.76e-07
+  CC GO:0015629 actin cytoskeleton                                       4/ 4 members,   42 in network, p = 4.16e-07
+
+------------------------------------------------------------
+Complex #121 | size 6 | density 0.800 | mean GO sim 0.836
+Members : YCR002C YDL225W YHR107C YJR076C YJR092W YLR314C
+Best reference #1 (size 57), OS = 0.000
+  shared  (0): 
+  extra   (6): YCR002C YDL225W YHR107C YJR076C YJR092W YLR314C
+  missing (57): YBL027W YBL087C YBL092W YBR031W YBR191W YDL075W YDL081C YDL082W YDL136W YDR012W YDR382W YDR418W YDR471W YEL054C YGL030W YGL031C YGL076C YGL103W YGL135W YGL147C YGR034W YGR085C YHL001W YHL033C YHR010W YHR141C YIL018W YIL133C YJL177W YKL180W YLL045C YLR029C YLR075W YLR325C YLR340W YLR344W YLR406C YLR448W YML073C YMR142C YMR194W YMR242C YNL069C YNL301C YOL039W YOL120C YOL127W YOR063W YOR312C YPL131W YPL143W YPL198W YPL220W YER117W YOR234C YNL067W YPR102C
+  annotated members: 6 of 6
+  BP GO:0031106 septin ring organization                                 6/ 6 members,   14 in network, p = 1.32e-13
+  BP GO:0032185 septin cytoskeleton organization                         6/ 6 members,   16 in network, p = 3.52e-13
+  BP GO:0007105 cytokinesis, division site positioning                   5/ 6 members,    7 in network, p = 1.47e-12
+  BP GO:0032186 cellular bud neck septin ring organization               5/ 6 members,    7 in network, p = 1.47e-12
+  BP GO:0000921 septin ring assembly                                     5/ 6 members,   10 in network, p = 1.76e-11
+  MF GO:0005200 structural constituent of cytoskeleton                   5/ 6 members,   11 in network, p = 3.22e-11
+  MF GO:0005525 GTP binding                                              6/ 6 members,   40 in network, p = 1.69e-10
+  MF GO:0019001 guanyl nucleotide binding                                6/ 6 members,   40 in network, p = 1.69e-10
+  MF GO:0032561 guanyl ribonucleotide binding                            6/ 6 members,   40 in network, p = 1.69e-10
+  MF GO:0010314 phosphatidylinositol-5-phosphate binding                 4/ 6 members,    6 in network, p = 8.34e-10
+  CC GO:0005619 ascospore wall                                           5/ 6 members,    5 in network, p = 7.00e-14
+  CC GO:0031105 septin complex                                           5/ 6 members,    5 in network, p = 7.00e-14
+  CC GO:0031160 spore wall                                               5/ 6 members,    5 in network, p = 7.00e-14
+  CC GO:0005618 cell wall                                                6/ 6 members,   13 in network, p = 7.55e-14
+  CC GO:0009277 fungal-type cell wall                                    6/ 6 members,   13 in network, p = 7.55e-14
+
+------------------------------------------------------------
+Complex #146 | size 8 | density 0.929 | mean GO sim 0.715
+Members : YDL140C YGL043W YGL070C YGR005C YGR063C YIL021W YML010W YOL005C
+Best reference #25 (size 11), OS = 0.182
+  shared  (4): YDL140C YGL070C YIL021W YOL005C
+  extra   (4): YGL043W YGR005C YGR063C YML010W
+  missing (7): YBR154C YDR404C YJL140W YOR151C YOR210W YOR224C YPR187W
+  annotated members: 8 of 8
+  BP GO:0006368 transcription elongation by RNA polymerase II            8/ 8 members,   61 in network, p = 2.87e-12
+  BP GO:0006354 DNA-templated transcription elongation                   8/ 8 members,   74 in network, p = 1.47e-11
+  BP GO:0006366 transcription by RNA polymerase II                       8/ 8 members,  150 in network, p = 5.12e-09
+  BP GO:0006351 DNA-templated transcription                              8/ 8 members,  206 in network, p = 6.83e-08
+  BP GO:0001172 RNA-templated transcription                              4/ 8 members,   11 in network, p = 8.46e-08
+  MF GO:0003968 RNA-directed RNA polymerase activity                     4/ 8 members,   11 in network, p = 8.46e-08
+  MF GO:0000993 RNA polymerase II complex binding                        4/ 8 members,   25 in network, p = 3.15e-06
+  MF GO:0043175 RNA polymerase core enzyme binding                       4/ 8 members,   27 in network, p = 4.35e-06
+  MF GO:0070063 RNA polymerase binding                                   4/ 8 members,   27 in network, p = 4.35e-06
+  MF GO:0003677 DNA binding                                              7/ 8 members,  215 in network, p = 5.24e-06
+  CC GO:0005665 RNA polymerase II, core complex                          4/ 8 members,   12 in network, p = 1.27e-07
+  CC GO:0016591 RNA polymerase II, holoenzyme                            5/ 8 members,   49 in network, p = 1.16e-06
+  CC GO:0055029 nuclear DNA-directed RNA polymerase complex              5/ 8 members,   53 in network, p = 1.74e-06
+  CC GO:0005654 nucleoplasm                                              7/ 8 members,  224 in network, p = 6.97e-06
+  CC GO:0000428 DNA-directed RNA polymerase complex                      5/ 8 members,   72 in network, p = 8.21e-06
